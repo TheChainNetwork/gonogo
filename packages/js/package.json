@@ -1,0 +1,16 @@
+{
+  "name": "gonogo-client",
+  "version": "0.1.0",
+  "description": "Check a merchant before your AI agent pays it. Client for the GoNoGo API.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["ai-agents", "x402", "merchant", "trust", "fraud", "payments", "mcp"],
+  "homepage": "https://gonogoapi.com",
+  "repository": { "type": "git", "url": "git+https://github.com/TheChainNetwork/gonogo.git", "directory": "packages/js" },
+  "license": "MIT"
+}
