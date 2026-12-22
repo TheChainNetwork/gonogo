@@ -2,10 +2,12 @@
 
 Check a merchant before your AI agent pays it. Returns `proceed`, `caution` or `stop`, a score and the signals behind it.
 
-Not on npm yet. Until then, copy `index.js` into your project as `gonogo.js`. There are no dependencies.
+```bash
+npm install gonogo-client
+```
 
 ```js
-import { checkMerchant } from "./gonogo.js";
+import { checkMerchant } from "gonogo-client";
 
 const result = await checkMerchant("https://shop.example.com");
 if (result.verdict === "stop") throw new Error(result.summary);
@@ -18,7 +20,7 @@ Free: 100 checks a day per IP address. No account, no key.
 Paid checks cost $0.01 in USDC through [x402](https://docs.x402.org). Pass a fetch that can pay:
 
 ```js
-import { GoNoGo } from "./gonogo.js";
+import { GoNoGo } from "gonogo-client";
 
 const gonogo = new GoNoGo({ paid: true, fetch: fetchWithPayment });
 await gonogo.check({ url: "https://shop.example.com", amount_usd: 49.99 });
