@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.TheChainNetwork/gonogo",
+  "title": "GoNoGo",
+  "description": "Check a merchant website before your agent pays it: proceed, caution or stop, with the signals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gonogoapi.com",
+  "repository": { "url": "https://github.com/TheChainNetwork/gonogo", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://gonogoapi.com/mcp" }]
+}
