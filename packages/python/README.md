@@ -2,10 +2,8 @@
 
 Check a merchant before your AI agent pays it. Returns `proceed`, `caution` or `stop`, a score and the signals behind it.
 
-Not on PyPI yet. Install from GitHub:
-
 ```bash
-pip install "gonogo-client @ git+https://github.com/TheChainNetwork/gonogo#subdirectory=packages/python"
+pip install gonogo-client
 ```
 
 ```python
