@@ -2,9 +2,9 @@
 
 The check an AI agent runs before it pays a merchant. One call returns `proceed`, `caution` or `stop`, a score from 0 to 100 and the signals behind it.
 
-Signals: domain age, site reachability, contact and policy pages, brand lookalikes and a community scam site list. Results are signals and an opinion, not a guarantee.
+Signals: domain age, site reachability, contact and policy pages, brand lookalikes, a community scam site list and, for GB businesses, a UK Companies House match. Results are signals and an opinion, not a guarantee.
 
-**Status:** live in test mode. Free checks work now. Paid checks settle on test networks until launch.
+**Status:** live. 100 free checks a day per IP address, then $0.01 a check in USDC on Avalanche, Base, Polygon or Arbitrum.
 
 ## MCP server
 
@@ -34,11 +34,16 @@ curl -X POST https://gonogoapi.com/v1/check/test \
   -d '{"url": "https://shop.example.com"}'
 ```
 
-Paid checks use `POST /v1/check` and cost $0.01 in USDC through [x402](https://docs.x402.org).
+Paid checks use `POST /v1/check` and cost $0.01 in USDC through [x402](https://docs.x402.org). The same paid check also works as a plain link: `GET /v1/check?url=shop.example.com`.
 
 ## JavaScript and Python
 
-Small clients live in [`packages/js`](packages/js) and [`packages/python`](packages/python).
+```bash
+npm install gonogo-client
+pip install gonogo-client
+```
+
+Both clients are small and have no dependencies. Source and examples: [`packages/js`](packages/js) and [`packages/python`](packages/python).
 
 ## Links
 
