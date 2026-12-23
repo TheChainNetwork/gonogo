@@ -29,6 +29,6 @@ gonogo = GoNoGo(paid=True, session=x402_session)
 gonogo.check("https://shop.example.com", amount_usd=49.99)
 ```
 
-The live service is in test mode. Paid checks settle on test networks (Avalanche Fuji and Base Sepolia) until launch.
+Paid checks settle in USDC on Avalanche, Base, Polygon or Arbitrum.
 
 Results are signals and an opinion, not a guarantee. Docs: [gonogoapi.com/docs](https://gonogoapi.com/docs)
