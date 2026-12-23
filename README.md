@@ -2,7 +2,9 @@
 
 The check an AI agent runs before it pays a merchant. One call returns `proceed`, `caution` or `stop`, a score from 0 to 100 and the signals behind it.
 
-Signals: domain age, site reachability, contact and policy pages, brand lookalikes, a community scam site list and, for GB businesses, a UK Companies House match. Results are signals and an opinion, not a guarantee.
+Signals: domain age, site reachability, contact and policy pages, brand lookalikes, a community scam site list and company registration. Results are signals and an opinion, not a guarantee.
+
+**Coverage:** global. Works for merchants in any country. US companies are matched in all 50 states with their state registration number, and national registers cover France and the UK in Europe. Other countries are matched through the global LEI index. Not every genuine business is in it, so a miss there does not lower the score.
 
 **Status:** live. 100 free checks a day per IP address, then $0.01 a check in USDC on Avalanche, Base, Polygon or Arbitrum.
 
