@@ -26,7 +26,7 @@ const gonogo = new GoNoGo({ paid: true, fetch: fetchWithPayment });
 await gonogo.check({ url: "https://shop.example.com", amount_usd: 49.99 });
 ```
 
-The live service is in test mode. Paid checks settle on test networks (Avalanche Fuji and Base Sepolia) until launch.
+Paid checks settle in USDC on Avalanche, Base, Polygon or Arbitrum.
 
 `checkMerchantTool` holds the tool name, description and JSON Schema for your agent framework.
 
